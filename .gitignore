@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+video/frame/
+video/waktu.json
+musik/campuran_video.wav
+referensi video/
+CHECKPOINT.md
+elevenlabs_key.txt
+*.blend1
